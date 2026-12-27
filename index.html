@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucas Martins Sorrentino</title>
+<meta name="claude:search" content="Página de portfólio pessoal, em inglês com opção em português, de um desenvolvedor de sistemas agênticos, GraphRAG e engenharia de dados com IA. Mostra projetos com links para o GitHub, pesquisa, trajetória, ferramentas e formação, em português e inglês. Inclui uma seção com a foto de um prêmio de inovação. Visual de pôster com um grafo de documentos e citações no topo, em azul cobalto e branco. Também chamada de site pessoal, currículo online ou página profissional.">
+<meta name="description" content="Lucas Martins Sorrentino: agentic systems, GraphRAG and AI data engineering for document-heavy, regulated workflows. Curitiba, Brazil.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#10142a;--soft:#4a5170;--blue:#1d3fd0;--pale:#eef1ff;--line:#d8ddf3;--accent:#ff5a3c;--card:#ffffff;--link:#1d3fd0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0a0f22;--ink:#e9ecf8;--soft:#a9b0cc;--blue:#2445d8;--pale:#121a3a;--line:#26305a;--card:#0f1630;--link:#8ea4ff}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0a0f22;--ink:#e9ecf8;--soft:#a9b0cc;--blue:#2445d8;--pale:#121a3a;--line:#26305a;--card:#0f1630;--link:#8ea4ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+html[data-lang=pt] .en,html[data-lang=en] .pt{display:none!important}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,42px);font-weight:800;margin-bottom:24px}
+h3{font-size:20px;font-weight:700}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff;padding:10px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav b{font-family:Archivo,sans-serif;font-size:18px;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;font-size:15px;opacity:.9}
+nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
+.links{display:flex;gap:18px;flex-wrap:wrap}
+button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid #fff;background:transparent;color:#fff;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(max-width:720px){.links{display:none}}
+header{background:var(--blue);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(34px,5.2vw,54px);font-weight:800;margin-bottom:20px}
+.hero p{font-size:17px;max-width:62ch;margin:0 0 14px;color:#e4e9ff}
+.where{font-size:15px;color:#c6d0ff!important}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.cta a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:22px;font-weight:600;text-decoration:none;border:1.5px solid #fff}
+.cta a.main{background:#fff;color:#1d3fd0}
+.cta a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+svg.graph{width:100%;height:auto;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card p{margin:0;color:var(--soft);font-size:15.5px}
+.card .fig{font-family:Archivo,sans-serif;font-weight:800;font-size:30px;color:var(--link);line-height:1}
+.fig small{display:block;font:500 13px Inter,sans-serif;color:var(--soft);margin-top:4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:13px;background:var(--pale);border-radius:6px;padding:2px 8px}
+.card .go{display:flex;gap:14px;flex-wrap:wrap;font-weight:600;font-size:15px}
+.card .go a{color:var(--link);text-decoration:none}
+.card .go a:hover{text-decoration:underline}
+.star{grid-column:1/-1;background:var(--blue);color:#fff;border:0}
+.star p,.star .fig small,.star .tags span{color:#e4e9ff}.star .fig,.star .go a{color:#fff}.star .tags span{background:rgba(255,255,255,.14)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px;margin:6px 0}
+.nums b{display:block;font:800 clamp(26px,3.4vw,38px)/1 Archivo,sans-serif}.nums span{font-size:14px;color:#c6d0ff}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px}
+.pillars h3{margin-bottom:8px}.pillars p{margin:0;color:var(--soft)}
+.pillars div{border-top:4px solid var(--accent);padding-top:14px}
+.award{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.award{grid-template-columns:minmax(0,1fr)}}
+.award img{width:100%;height:auto;display:block;border-radius:14px}
+.award figure{margin:0}.award figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.award blockquote{margin:14px 0}
+.award .who{color:var(--soft);font-size:15px}
+.me{display:flex;align-items:center;gap:14px;margin-bottom:22px}.me img{width:88px;height:88px;border-radius:50%;border:3px solid #fff;object-fit:cover}.me b{font:700 18px Archivo,sans-serif;display:block}.me span{color:#c6d0ff;font-size:15px}
+.shot{width:100%;height:auto;border-radius:10px;display:block;margin:4px 0}
+.state{font-size:13px;font-weight:600;color:var(--accent)}
+.alt{background:var(--pale)}
+.more{columns:2 300px;gap:32px;padding:0;margin:0;list-style:none}
+.more li{break-inside:avoid;padding:10px 0;border-bottom:1px solid var(--line)}
+.more a{font-weight:600}
+.more span{color:var(--soft);font-size:15px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.steps{list-style:none;margin:0;padding:0;border-left:3px solid var(--blue)}
+.steps li{position:relative;padding:0 0 22px 22px}
+.steps li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
+.steps li.now::before{background:var(--accent);border-color:var(--accent)}
+.steps b{display:block}
+.steps span{color:var(--soft);font-size:15px}
+.tools dt{font-weight:700;margin-top:14px}
+.tools dd{margin:2px 0 0;color:var(--soft)}
+blockquote{margin:0 0 18px;font-family:Archivo,sans-serif;font-size:clamp(20px,2.4vw,26px);font-weight:700;line-height:1.25}
+.research p{color:var(--soft);max-width:68ch}
+.li{border:2px dashed var(--line);border-radius:14px;padding:22px}
+footer{background:var(--blue);color:#dfe5ff;font-size:14px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+</style>
+</head>
+<body>
+<nav>
+ <div class="wrap">
+  <b>Lucas Martins Sorrentino</b>
+  <div class="links">
+   <a href="#foco"><span class="pt">Foco</span><span class="en">Focus</span></a>
+   <a href="#premio"><span class="pt">Prêmio</span><span class="en">Award</span></a>
+   <a href="#projetos"><span class="pt">Projetos</span><span class="en">Projects</span></a>
+   <a href="#pesquisa"><span class="pt">Pesquisa</span><span class="en">Research</span></a>
+   <a href="#trajetoria"><span class="pt">Trajetória</span><span class="en">Path</span></a>
+   <a href="#contato"><span class="pt">Contato</span><span class="en">Contact</span></a>
+  </div>
+  <button id="lang" type="button" aria-label="Mudar idioma / Switch language"><span class="pt">English</span><span class="en">Português</span></button>
+ </div>
+</nav>
+
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <div class="me"><img src="img/lucas.jpg" width="88" height="88" alt="Foto de Lucas Martins Sorrentino"><div><b>Lucas Martins Sorrentino</b><span class="pt">Engenharia de IA · Curitiba</span><span class="en">AI engineering · Curitiba</span></div></div>
+   <h1 class="pt">Crio e orquestro sistemas agênticos que mostram de onde tiraram cada resposta</h1>
+   <h1 class="en">I build and orchestrate agentic systems that show where every answer came from</h1>
+   <p class="pt">GraphRAG, sistemas multiagente e engenharia de dados com IA para processos regulados e cheios de documentos. Gosto de sistemas que citam a fonte e deixam a decisão com quem é responsável por ela.</p>
+   <p class="en">GraphRAG, multi-agent systems and AI data engineering for document-heavy, regulated workflows. I like systems that cite their sources and leave the decision with the person who is accountable for it.</p>
+   <p class="pt">No Estúdio de Inovação do TCE-PR, aplico engenharia de dados e IA à auditoria, no projeto AUDIA. Sou servidor da UFPR desde 2017 e venho das Ciências Sociais.</p>
+   <p class="en">At the Innovation Studio of the Paraná State Court of Audit (TCE-PR), I apply data engineering and AI to audit work in the AUDIA project. I've been a public servant at UFPR since 2017, and my background is in the social sciences.</p>
+   <p class="where">Curitiba, Brasil · UTC−3</p>
+   <div class="cta">
+    <a class="main" href="#projetos"><span class="pt">Ver projetos</span><span class="en">See projects</span></a>
+    <a href="https://github.com/lucasmsorrentino">GitHub</a>
+    <a href="https://www.linkedin.com/in/lucas-martins-sorrentino/">LinkedIn</a>
+   </div>
+  </div>
+  <svg class="graph" viewBox="0 0 560 440" role="img" aria-label="Regulations linked through an agent to a cited answer and a human decision">
+   <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a5bff"/><stop offset="1" stop-color="#1630a8"/></linearGradient>
+   </defs>
+   <rect x="10" y="10" width="540" height="420" rx="28" fill="url(#sky)"/>
+   <g stroke="#9fb2ff" stroke-width="2" fill="none" opacity=".75">
+    <path d="M140 110 C 220 110, 230 200, 290 210"/>
+    <path d="M140 220 C 200 220, 230 215, 290 215"/>
+    <path d="M140 330 C 220 330, 230 230, 290 222"/>
+    <path d="M330 215 C 380 215, 390 150, 430 140"/>
+    <path d="M330 220 C 390 225, 400 300, 430 310" stroke-dasharray="6 6"/>
+   </g>
+   <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
+    <g>
+     <rect x="44" y="76" width="112" height="70" rx="8" fill="#0e1f7a"/>
+     <rect x="38" y="70" width="112" height="70" rx="8" fill="#fff"/>
+     <rect x="52" y="86" width="60" height="7" rx="3" fill="#1d3fd0"/>
+     <rect x="52" y="101" width="82" height="5" rx="2" fill="#c7d0f5"/>
+     <rect x="52" y="112" width="70" height="5" rx="2" fill="#c7d0f5"/>
+     <text x="52" y="132" fill="#10142a" font-size="11">Res. 37/97</text>
+    </g>
+    <g>
+     <rect x="44" y="186" width="112" height="70" rx="8" fill="#0e1f7a"/>
+     <rect x="38" y="180" width="112" height="70" rx="8" fill="#fff"/>
+     <rect x="52" y="196" width="60" height="7" rx="3" fill="#1d3fd0"/>
+     <rect x="52" y="211" width="82" height="5" rx="2" fill="#c7d0f5"/>
+     <rect x="52" y="222" width="70" height="5" rx="2" fill="#c7d0f5"/>
+     <text x="52" y="242" fill="#10142a" font-size="11">Instrução</text>
+    </g>
+    <g>
+     <rect x="44" y="296" width="112" height="70" rx="8" fill="#0e1f7a"/>
+     <rect x="38" y="290" width="112" height="70" rx="8" fill="#fff"/>
+     <rect x="52" y="306" width="60" height="7" rx="3" fill="#1d3fd0"/>
+     <rect x="52" y="321" width="82" height="5" rx="2" fill="#c7d0f5"/>
+     <rect x="52" y="332" width="70" height="5" rx="2" fill="#c7d0f5"/>
+     <text x="52" y="352" fill="#10142a" font-size="11">Regimento</text>
+    </g>
+    <circle cx="310" cy="216" r="34" fill="#0e1f7a"/>
+    <circle cx="310" cy="212" r="34" fill="#fff"/>
+    <circle cx="310" cy="212" r="12" fill="#ff5a3c"/>
+    <text x="310" y="270" text-anchor="middle" fill="#fff">agente</text>
+    <g>
+     <rect x="424" y="96" width="104" height="84" rx="10" fill="#0e1f7a"/>
+     <rect x="420" y="90" width="104" height="84" rx="10" fill="#fff"/>
+     <rect x="434" y="106" width="76" height="6" rx="3" fill="#c7d0f5"/>
+     <rect x="434" y="118" width="64" height="6" rx="3" fill="#c7d0f5"/>
+     <rect x="434" y="136" width="58" height="22" rx="11" fill="#ff5a3c"/>
+     <text x="463" y="151" text-anchor="middle" fill="#fff" font-size="11">fonte</text>
+    </g>
+    <text x="472" y="198" text-anchor="middle" fill="#fff">resposta</text>
+    <g>
+     <rect x="424" y="276" width="104" height="66" rx="10" fill="#0e1f7a"/>
+     <rect x="420" y="270" width="104" height="66" rx="10" fill="#ffd9d1"/>
+     <circle cx="446" cy="296" r="10" fill="#10142a"/>
+     <rect x="438" y="310" width="16" height="16" rx="5" fill="#10142a"/>
+     <rect x="464" y="292" width="46" height="6" rx="3" fill="#10142a" opacity=".5"/>
+     <rect x="464" y="306" width="36" height="6" rx="3" fill="#10142a" opacity=".5"/>
+    </g>
+    <text x="472" y="362" text-anchor="middle" fill="#fff">decisão humana</text>
+    <text x="96" y="404" text-anchor="middle" fill="#c6d0ff" font-weight="500">normas</text>
+   </g>
+  </svg>
+ </div>
+</header>
+
+<section class="band alt" id="foco">
+ <div class="wrap">
+  <h2><span class="pt">O que eu faço</span><span class="en">What I do</span></h2>
+  <div class="pillars">
+   <div><h3>GraphRAG</h3>
+    <p class="pt">Grafo e vetores no mesmo banco (Neo4j), com as relações entre normas (cita, revoga, altera) e a vigência de cada uma, para a resposta citar a regra certa na data certa.</p>
+    <p class="en">Graph and vectors in one database (Neo4j), with the links between regulations (cites, revokes, amends) and whether each is in force, so the answer cites the right rule for the right date.</p></div>
+   <div><h3 class="pt">Sistemas agênticos</h3><h3 class="en">Agentic systems</h3>
+    <p class="pt">Criação e orquestração de agentes e pipelines multiagente com LangGraph, Claude Agent SDK e servidores MCP, com guardas, testes e revisão humana antes de qualquer decisão.</p>
+    <p class="en">Building and orchestrating agents and multi-agent pipelines with LangGraph, the Claude Agent SDK and MCP servers, with guardrails, tests and human review before any decision.</p></div>
+   <div><h3 class="pt">Dados com engenharia de IA</h3><h3 class="en">AI data engineering</h3>
+    <p class="pt">Levar documentos e bancos de dados, como SQL Server, até os modelos de IA: extração, limpeza, carga e avaliação. É o trabalho que faço no AUDIA, no TCE-PR.</p>
+    <p class="en">Getting documents and databases, such as SQL Server, to AI models: extraction, cleaning, loading and evaluation. It is my work on AUDIA at TCE-PR.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="premio">
+ <div class="wrap award">
+  <figure>
+   <img src="img/premio-servidor-inovador-2026.jpg" width="1600" height="1266" alt="Entrega do prêmio Servidor Inovador 2026 do TCE-PR, com o título do trabalho e os autores no telão" loading="lazy">
+   <figcaption class="pt">Entrega do prêmio, TCE-PR, 2026</figcaption><figcaption class="en">Award ceremony, TCE-PR, 2026</figcaption>
+  </figure>
+  <div>
+   <h2 style="margin-bottom:8px"><span class="pt">Prêmio Servidor Inovador 2026</span><span class="en">Innovative Public Servant Award 2026</span></h2>
+   <p class="pt" style="color:var(--soft);margin:0">Tribunal de Contas do Estado do Paraná (TCE-PR)</p>
+   <p class="en" style="color:var(--soft);margin:0">Paraná State Court of Audit (TCE-PR)</p>
+   <blockquote class="pt">Auditoria Inteligente: inovação no processo de auditoria com uso de inteligência artificial como suporte à tomada de decisão</blockquote>
+   <blockquote class="en">Smart Audit: innovation in the audit process using artificial intelligence to support decision-making</blockquote>
+   <p class="pt">Trabalho premiado do projeto AUDIA, no Estúdio de Inovação do TCE-PR.</p>
+   <p class="en">Award-winning work from the AUDIA project at the TCE-PR Innovation Studio.</p>
+   <p class="who"><span class="pt">Autores:</span><span class="en">Authors:</span> Vitor Hugo Steinke, Roberto Alves Ribeiro, Luiz Henrique Luersen Junior, Renan Belem Biavati, Lucas Martins Sorrentino</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="projetos">
+ <div class="wrap">
+  <h2><span class="pt">Projetos em destaque</span><span class="en">Featured projects</span></h2>
+  <div class="grid" id="cards">
+   <article class="card star">
+    <h3 style="font-size:clamp(24px,3vw,32px)">UFPR GraphRAG</h3>
+    <p class="pt">Consulta às normas da UFPR e aos documentos do curso de Design Gráfico com um banco só: o Neo4j guarda o grafo e os vetores. O agente cita a fonte de cada afirmação e diz se a norma vale, mas não decide pedidos. Quatro portas de entrada: página com chat e visualização do grafo, API com busca semântica e Cypher só de leitura, servidor MCP para agentes e um agente em LangChain no Colab.</p>
+    <p class="en">Search over UFPR regulations and the Graphic Design course documents with a single database: Neo4j holds both the graph and the vectors. The agent cites the source of every claim and says whether a rule is in force, but never decides requests. Four ways in: a page with chat and graph view, an API with semantic search and read-only Cypher, an MCP server for agents, and a LangChain agent on Colab.</p>
+    <div class="nums">
+     <div><b>1.816</b><span class="pt">documentos</span><span class="en">documents</span></div>
+     <div><b>53.037</b><span class="pt">trechos indexados</span><span class="en">indexed chunks</span></div>
+     <div><b>5.304</b><span class="pt">citações entre normas</span><span class="en">citations between rules</span></div>
+     <div><b>4.712</b><span class="pt">testes</span><span class="en">tests</span></div>
+    </div>
+    <div class="go"><a href="https://ufpr-graphrag.tail9f5159.ts.net">Demo</a><a href="https://github.com/lucasmsorrentino/agente-normas-ufpr"><span class="pt">Agente</span><span class="en">Agent</span></a><a href="https://github.com/lucasmsorrentino/busca-normas-ufpr"><span class="pt">Estudo de busca</span><span class="en">Retrieval study</span></a><span class="pt" style="opacity:.8">código abre em breve</span><span class="en" style="opacity:.8">code opening soon</span></div>
+    <div class="tags"><span>Neo4j</span><span>GraphRAG</span><span>FastAPI</span><span>MCP</span><span>LangGraph</span><span>embeddinggemma</span><span>Oracle Cloud</span></div>
+   </article>
+   <article class="card" style="grid-column:1/-1">
+    <h3 style="font-size:clamp(22px,2.6vw,28px)">CMEI Conecta <span style="font-weight:500;color:var(--soft);font-size:16px">appCreche</span></h3>
+    <img class="shot" src="img/cmei-conecta-telas.jpg" width="1400" height="601" alt="Telas do app CMEI Conecta: entrada, avisos, rotina, saúde e agenda" loading="lazy">
+    <p class="pt">Agenda digital entre creche pública e famílias, nascida num projeto de extensão. A equipe publica avisos e registra rotina e saúde; cada família vê só o que é dos próprios filhos, com a regra garantida na API. Tem modo demonstração que roda no navegador.</p>
+    <p class="en">Digital diary between public daycare centers and families, born in a university outreach project. Staff post notices and log routines and health; each family sees only their own children, enforced in the API. Includes a demo mode that runs in the browser.</p>
+    <div class="go"><a href="https://github.com/lucasmsorrentino/appCreche"><span class="pt">Código</span><span class="en">Code</span></a></div>
+    <div class="tags"><span>Flutter</span><span>FastAPI</span><span>SQLModel</span><span>JWT</span><span>pytest</span><span>GitHub Actions</span></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <h2><span class="pt">Mais no GitHub</span><span class="en">More on GitHub</span></h2>
+  <ul class="more" id="more"></ul>
+ </div>
+</section>
+
+<section class="band research" id="pesquisa">
+ <div class="wrap two">
+  <div>
+   <h2><span class="pt">Pesquisa</span><span class="en">Research</span></h2>
+   <blockquote class="pt">Agentes de IA generativa para automação de processos burocráticos: fundamentos científicos e estratégia de auto-otimização</blockquote>
+   <blockquote class="en">Generative AI agents for automating bureaucratic processes: scientific foundations and a self-optimization strategy</blockquote>
+   <p class="pt">TCC da especialização em IA Aplicada, UFPR, 2026. Orientador: Prof. Dr. Jaime Wojciechowski.</p>
+   <p class="en">Specialization thesis, Applied AI, UFPR, 2026. Advisor: Prof. Jaime Wojciechowski, PhD.</p>
+   <p class="pt">O protótipo (código privado) é um pipeline multiagente em LangGraph que classifica demandas administrativas, busca as normas por RAG vetorial com RAPTOR e por um grafo em Neo4j que guarda a vigência de cada norma, e prepara rascunhos para revisão humana. Nada sai sem uma pessoa aprovar.</p>
+   <p class="en">The prototype (private code) is a LangGraph multi-agent pipeline that classifies administrative requests, retrieves the rules through vector RAG with RAPTOR and a Neo4j graph that tracks whether each rule is in force, and drafts replies for human review. Nothing goes out without a person's approval.</p>
+  </div>
+  <div>
+   <h3 style="margin-bottom:14px"><span class="pt">Interesses</span><span class="en">Interests</span></h3>
+   <p class="pt">Agentes de LLM com supervisão humana, otimização automática de prompts, RAG híbrido (vetor + grafo) para documentos normativos e ciência social computacional: desinformação, precificação algorítmica e desigualdades em saúde.</p>
+   <p class="en">Human-in-the-loop LLM agents, automatic prompt optimization, hybrid vector-graph RAG over regulatory documents, and computational social science: disinformation, algorithmic pricing and health inequalities.</p>
+   <p class="pt">Alguns projetos são privados porque envolvem sistemas institucionais. Posso apresentá-los em conversa.</p>
+   <p class="en">Some projects are private because they involve institutional systems. I'm happy to walk through them in a conversation.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="trajetoria">
+ <div class="wrap two">
+  <div>
+   <h2><span class="pt">Trajetória</span><span class="en">Path</span></h2>
+   <ol class="steps">
+    <li><b class="pt">Bacharelado em Ciências Sociais, UFPR</b><b class="en">BA in Social Sciences, UFPR</b><span>2006–2012</span></li>
+    <li><b class="pt">IBGE: pesquisas domiciliares e base territorial</b><b class="en">IBGE: household surveys and territorial mapping</b><span class="pt">3 anos</span><span class="en">3 years</span></li>
+    <li><b class="pt">Servidor técnico-administrativo da UFPR</b><b class="en">Public servant at UFPR</b><span class="pt">desde 2017</span><span class="en">since 2017</span></li>
+    <li><b class="pt">Tecnologia em Análise e Desenvolvimento de Sistemas, UNINTER</b><b class="en">Technologist in Systems Analysis and Development, UNINTER</b><span>2023–2025</span></li>
+    <li><b class="pt">Especialização em IA Aplicada, UFPR</b><b class="en">Specialization in Applied AI, UFPR</b><span>2025–2026</span></li>
+    <li class="now"><b class="pt">Estúdio de Inovação do TCE-PR: dados e IA para auditoria (AUDIA)</b><b class="en">TCE-PR Innovation Studio: data and AI for audit (AUDIA)</b><span class="pt">atual</span><span class="en">current</span></li>
+    <li class="now"><b class="pt">Especialização em IA Generativa, UFPR</b><b class="en">Specialization in Generative AI, UFPR</b><span class="pt">2026–2027, em andamento</span><span class="en">2026–2027, in progress</span></li>
+   </ol>
+  </div>
+  <div>
+   <h2><span class="pt">Ferramentas</span><span class="en">Toolbox</span></h2>
+   <dl class="tools">
+    <dt class="pt">Agentes de LLM</dt><dt class="en">LLM agents</dt>
+    <dd>LangGraph <span class="pt">(multiagente)</span><span class="en">(multi-agent)</span>, Claude Agent SDK, Claude Code <span class="pt">(skills, hooks, subagentes)</span><span class="en">(skills, hooks, subagents)</span>, Pydantic AI, MCP, tool calling</dd>
+    <dt class="pt">Padrões</dt><dt class="en">Patterns</dt>
+    <dd>RAG, GraphRAG, RAPTOR, Self-Refine, Reflexion, <span class="pt">cascata de modelos, revisão humana</span><span class="en">model cascading, human review</span></dd>
+    <dt class="pt">Modelos</dt><dt class="en">Models</dt>
+    <dd>Anthropic, OpenAI, Gemini, NVIDIA NIM, OpenRouter, <span class="pt">modelos locais via Ollama, roteados pelo LiteLLM</span><span class="en">local models via Ollama, routed through LiteLLM</span></dd>
+    <dt class="pt">Dados e busca</dt><dt class="en">Data and retrieval</dt>
+    <dd>Python, LangChain, LanceDB, Milvus, Neo4j, PyTorch, pandas, R</dd>
+    <dt>Microsoft</dt>
+    <dd>SQL Server, Microsoft 365 Copilot, Copilot Studio, Azure, Azure OpenAI, Power Platform</dd>
+    <dt class="pt">Back-end e infraestrutura</dt><dt class="en">Backend and infra</dt>
+    <dd>FastAPI, SQLite, Docker, Oracle Cloud, Tailscale, Playwright</dd>
+   </dl>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="contato">
+ <div class="wrap two">
+  <div>
+   <h2><span class="pt">Vamos conversar</span><span class="en">Let's talk</span></h2>
+   <p class="pt">O caminho mais rápido é o LinkedIn. O código está no GitHub.</p>
+   <p class="en">LinkedIn is the fastest way to reach me. The code is on GitHub.</p>
+   <div class="cta" style="--x:1">
+    <a href="https://www.linkedin.com/in/lucas-martins-sorrentino/" style="border-color:var(--blue);color:var(--blue)">LinkedIn</a>
+    <a href="https://github.com/lucasmsorrentino" style="border-color:var(--blue);color:var(--blue)">GitHub</a>
+   </div>
+  </div>
+  <div class="li">
+   <h3 class="pt">Experiência no LinkedIn</h3><h3 class="en">Experience on LinkedIn</h3>
+   <p class="pt" style="color:var(--soft)">Espaço reservado para o resumo de experiência e recomendações do LinkedIn.</p>
+   <p class="en" style="color:var(--soft)">Placeholder for the LinkedIn experience summary and recommendations.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="band" style="padding-block:24px">
+ <div class="wrap">
+  <span>Lucas Martins Sorrentino</span>
+  <span class="pt">Atualizado em dezembro de 2026</span><span class="en">Updated December 2026</span>
+ </div>
+</footer>
+
+<script>
+{
+const P = [
+ {n:"agente-normas-ufpr",fig:"Colab",figpt:"roda com modelo aberto, sem chave de API",figen:"runs on an open model, no API key",
+  pt:"Assistente que responde sobre as normas da UFPR e do curso de Design Gráfico: cita a norma, diz se ela vale hoje e nunca decide o pedido.",
+  en:"Assistant that answers questions about UFPR regulations: it cites the rule, says whether it is in force today and never decides the request.",
+  tags:["LangChain","LangGraph","MCP","Ollama","pytest"],extra:[["Colab","https://colab.research.google.com/github/lucasmsorrentino/agente-normas-ufpr/blob/main/notebook/agente_ufpr_graphrag.ipynb"]]},
+ {n:"ufpr-rag-api",fig:"35.359",figpt:"trechos de ~3.400 normas, com citação obrigatória",figen:"chunks from ~3,400 regulations, citation required",
+  pt:"Perguntas e respostas sobre normas da UFPR em duas VMs na Oracle Cloud: o modelo fica numa rede privada, sem porta exposta.",
+  en:"Q&A over UFPR regulations on two Oracle Cloud VMs: the model sits on a private network with no exposed port.",
+  tags:["FastAPI","LanceDB","e5-large","NVIDIA NIM"],extra:[["App","https://ufpr-rag.tail9f5159.ts.net"]]},
+ {n:"busca-normas-ufpr",fig:"TF-IDF → LLM",figpt:"escada de métodos de busca",figen:"a ladder of retrieval methods",
+  pt:"Estudo: a ementa oficial acha a resolução? Compara TF-IDF, BM25, vetores, fusões e reordenamento por LLM nos atos dos conselhos da UFPR.",
+  en:"Study: does the official summary find the resolution? Compares TF-IDF, BM25, vectors, fusion and LLM re-ranking on UFPR council acts.",
+  tags:["BM25","RRF","embeddings","CI"],statept:"em andamento",stateen:"in progress"},
+ {n:"monitor_concursos_ti",fig:"272",figpt:"testes automatizados",figen:"automated tests",
+  pt:"Monitor híbrido (determinístico + LLM) de três fontes de concursos: deduplica órgãos e só avisa no Telegram quando a fase avança.",
+  en:"Hybrid deterministic + LLM monitor across three public exam sources: deduplicates agencies and alerts on Telegram only when the stage advances.",
+  tags:["LangChain","LiteLLM","SQLite","Telegram"]},
+ {n:"AI_Personal_Trainer_App",fig:"IA propõe",figpt:"regras em código validam",figen:"code rules validate",
+  pt:"Treinador de força pessoal: o LLM planeja os ciclos, um validador aplica as regras e um app Flutter (fork do wger) treina offline no Android.",
+  en:"Personal strength coach: the LLM plans the cycles, a validator enforces the rules and a Flutter app (wger fork) trains offline on Android.",
+  tags:["Python","Flutter","PowerSync","Docker"],statept:"em andamento",stateen:"in progress"},
+ {n:"pklot-troca-lm-head",fig:"0,9929",figpt:"F1 ao trocar de estacionamento (MobileNet: 0,9442)",figen:"F1 across parking lots (MobileNet: 0.9442)",
+  pt:"Troca a LM Head do GIT por uma cabeça binária para dizer se a vaga está livre, comparada a uma MobileNetV3 no PKLot.",
+  en:"Swaps GIT's LM head for a binary head to classify parking spots, compared with a MobileNetV3 on PKLot.",
+  tags:["PyTorch","Transformers","PKLot"]},
+ {n:"observatorio-digital-bigdata-arch",fig:"Lambda",figpt:"arquitetura de big data",figen:"big data architecture",
+  pt:"Arquitetura para monitorar desinformação e redes de bots em mídias sociais.",
+  en:"Architecture for monitoring disinformation and bot networks on social media.",
+  tags:["Kafka","Spark","HDFS","Neo4j"]},
+ {n:"coachman",fig:"Jogar",figpt:"Python no navegador via WebAssembly",figen:"Python in the browser via WebAssembly",
+  pt:"Jogo de labirinto brasileiro em pygame, com a IA de cada perseguidor explicada e um modo Raio-X que mostra o alvo em tempo real.",
+  en:"Brazilian maze game in pygame, with each chaser's AI explained and an X-ray mode that shows its target live.",
+  tags:["pygame-ce","WebAssembly","GitHub Pages"],extra:[["Jogar / Play","https://lucasmsorrentino.github.io/coachman/"]]}
+];
+const M = [
+ ["AgenteAgenda","Agente no Telegram com Google Calendar e Anytype","Telegram agent with Google Calendar and Anytype"],
+ ["ProdGenAI","Chatbot com Llama 3.3 70B em produção numa VM ARM","Llama 3.3 70B chatbot in production on an ARM VM"],
+ ["visuDados-storyTelling","Desigualdades raciais em internações do SUS","Racial inequalities in SUS hospital admissions"],
+ ["NLP","NLP clássico: TF-IDF, LSA e k-means","Classic NLP: TF-IDF, LSA and k-means"],
+ ["GenAI-LangChain-AgenteAvaliador","Agente avaliador de reviews com LangChain e Ollama","Review-grading agent with LangChain and Ollama"],
+ ["monitor_c3sl","Monitor de site com hash e alertas no Telegram","Website monitor with hashing and Telegram alerts"],
+  ["genaiufpr-fastapi","API guiada com FastAPI e open-meteo","Guided FastAPI exercise with open-meteo"]
+];
+const gh = n => "https://github.com/lucasmsorrentino/" + n;
+document.getElementById("cards").insertAdjacentHTML("beforeend", P.map(p => `
+ <article class="card">
+  <div class="fig">${p.fig}<small><span class="pt">${p.figpt}</span><span class="en">${p.figen}</span></small></div>
+  <h3>${p.n}</h3>
+  ${p.statept ? `<span class="state"><span class="pt">${p.statept}</span><span class="en">${p.stateen}</span></span>` : ""}
+  <p class="pt">${p.pt}</p><p class="en">${p.en}</p>
+  <div class="go"><a href="${gh(p.n)}"><span class="pt">Código</span><span class="en">Code</span></a>${(p.extra||[]).map(e => `<a href="${e[1]}">${e[0]}</a>`).join("")}</div>
+  <div class="tags">${p.tags.map(t => `<span>${t}</span>`).join("")}</div>
+ </article>`).join(""));
+document.getElementById("more").innerHTML = M.map(m => `<li><a href="${gh(m[0])}">${m[0]}</a><br><span class="pt">${m[1]}</span><span class="en">${m[2]}</span></li>`).join("");
+const root = document.documentElement;
+const setLang = l => { root.dataset.lang = l; root.lang = l === "en" ? "en" : "pt-BR"; try { localStorage.setItem("lang", l) } catch (e) {} };
+try { const s = localStorage.getItem("lang"); if (s === "en" || s === "pt") setLang(s) } catch (e) {}
+document.getElementById("lang").addEventListener("click", () => setLang(root.dataset.lang === "pt" ? "en" : "pt"));
+}
+</script>
+</body>
+</html>
