@@ -4,91 +4,132 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lucas Martins Sorrentino</title>
-<meta name="claude:search" content="Página de portfólio pessoal, em inglês com opção em português, de um desenvolvedor de sistemas agênticos, GraphRAG e engenharia de dados com IA. Mostra projetos com links para o GitHub, pesquisa, trajetória, ferramentas e formação, em português e inglês. Inclui uma seção com a foto de um prêmio de inovação. Visual de pôster com um grafo de documentos e citações no topo, em azul cobalto e branco. Também chamada de site pessoal, currículo online ou página profissional.">
+<meta name="claude:search" content="Página de portfólio pessoal, em inglês com opção em português, de um desenvolvedor de sistemas agênticos, GraphRAG e engenharia de dados com IA. Mostra projetos com links para o GitHub, pesquisa, trajetória, ferramentas e formação, em português e inglês. Inclui uma seção com a foto de um prêmio de inovação. Visual editorial claro, com títulos em serifa e, no topo, a ilustração de uma resposta que cita as normas e passa por revisão humana. Também chamada de site pessoal, currículo online ou página profissional.">
 <meta name="description" content="Lucas Martins Sorrentino: agentic systems, GraphRAG and AI data engineering for document-heavy, regulated workflows. Curitiba, Brazil.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#ffffff;--ink:#10142a;--soft:#4a5170;--blue:#1d3fd0;--pale:#eef1ff;--line:#d8ddf3;--accent:#ff5a3c;--card:#ffffff;--link:#1d3fd0}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0a0f22;--ink:#e9ecf8;--soft:#a9b0cc;--blue:#2445d8;--pale:#121a3a;--line:#26305a;--card:#0f1630;--link:#8ea4ff}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#0a0f22;--ink:#e9ecf8;--soft:#a9b0cc;--blue:#2445d8;--pale:#121a3a;--line:#26305a;--card:#0f1630;--link:#8ea4ff}
+:root{color-scheme:light;--bg:#f6f5f1;--paper:#fbfaf7;--card:#ffffff;--ink:#0e1121;--soft:#4f5468;--mute:#80869a;--line:#e2e0d8;--accent:#2b46e0;--accent-ink:#1d34b8;--pale:#eceefa;--warm:#e2553a;--link:#2b46e0;--dark:#0e1121;--on-dark:#f2f1ec;--on-dark-soft:#b9bccb}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0b0d16;--paper:#0f121d;--card:#121624;--ink:#ecebe6;--soft:#a7abbb;--mute:#767c91;--line:#242839;--accent:#8196ff;--accent-ink:#a8b6ff;--pale:#181d31;--warm:#ff7a5f;--link:#9aabff;--dark:#161b2e;--on-dark:#f2f1ec;--on-dark-soft:#b0b4c6}}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 html[data-lang=pt] .en,html[data-lang=en] .pt{display:none!important}
 a{color:inherit}
-h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
-h2{font-size:clamp(28px,4vw,42px);font-weight:800;margin-bottom:24px}
-h3{font-size:20px;font-weight:700}
-.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-nav{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff;padding:10px max(5vw,16px)}
-nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-nav b{font-family:Archivo,sans-serif;font-size:18px;margin-right:auto}
-nav a{text-decoration:none;font-weight:500;font-size:15px;opacity:.9}
-nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
-.links{display:flex;gap:18px;flex-wrap:wrap}
-button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid #fff;background:transparent;color:#fff;cursor:pointer}
-button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-@media(max-width:720px){.links{display:none}}
-header{background:var(--blue);color:#fff}
-.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
-.hero h1{font-size:clamp(34px,5.2vw,54px);font-weight:800;margin-bottom:20px}
-.hero p{font-size:17px;max-width:62ch;margin:0 0 14px;color:#e4e9ff}
-.where{font-size:15px;color:#c6d0ff!important}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.cta a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:22px;font-weight:600;text-decoration:none;border:1.5px solid #fff}
-.cta a.main{background:#fff;color:#1d3fd0}
-.cta a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
-svg.graph{width:100%;height:auto;display:block}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.012em;margin:0}
+h1{line-height:1.02}h2{font-size:clamp(38px,4.8vw,60px);line-height:1.04;margin-bottom:36px}
+h2 em,h1 em{font-style:italic;color:var(--accent)}
+h3{font:600 19px/1.25 Inter,sans-serif;letter-spacing:-.01em;margin:0}
+.eyebrow{font:500 12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);display:flex;align-items:center;gap:12px;margin:0 0 18px}
+.eyebrow::after{content:"";height:1px;width:48px;background:var(--line)}
+.band{padding-block:clamp(64px,9vw,128px);padding-inline:max(5vw,18px);border-top:1px solid var(--line)}
+.wrap{max-width:1180px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 84%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:12px max(5vw,18px)}
+nav .wrap{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+nav b{font:400 22px/1 "Instrument Serif",Georgia,serif;margin-right:auto;letter-spacing:-.01em}
+nav a{text-decoration:none;font-size:14px;color:var(--soft);transition:color .2s}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+.links{display:flex;gap:24px;flex-wrap:wrap}
+button{font:500 13px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.04em;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:border-color .2s}
+button:hover{border-color:var(--ink)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:760px){.links{display:none}}
+header.band{border-top:0;padding-top:clamp(48px,7vw,104px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(32px,5vw,72px);align-items:center}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(46px,6.2vw,82px);margin-bottom:28px}
+.hero p{font-size:17.5px;max-width:58ch;margin:0 0 14px;color:var(--soft)}
+.where{font:500 12.5px "JetBrains Mono",ui-monospace,monospace!important;letter-spacing:.06em;color:var(--mute)!important;margin-top:22px!important}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.cta a{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:500;font-size:15px;text-decoration:none;border:1px solid var(--line);background:var(--card);transition:background .2s,border-color .2s,color .2s}
+.cta a.main{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.cta a:hover{border-color:var(--ink)}
+.cta a.main:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.me{display:flex;align-items:center;gap:14px;margin-bottom:34px}
+.me img{width:56px;height:56px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px var(--line),0 0 0 4px var(--bg),0 0 0 5px var(--line)}
+.me b{font:600 15px Inter,sans-serif;display:block}.me span{color:var(--mute);font-size:14px}
+/* answer trace */
+.trace{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:10px 22px 18px;box-shadow:0 40px 80px -40px rgba(14,17,33,.28),0 2px 6px rgba(14,17,33,.04);font-size:14.5px;line-height:1.55}
+.trace .top{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font:500 11px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.trace .top i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3ec27a;margin-right:8px;vertical-align:1px}
+.trace .row{padding:16px 0;border-bottom:1px solid var(--line)}
+.trace .lbl{display:block;font:500 10.5px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.trace .q{font-weight:500;font-size:15.5px}
+.trace .a{color:var(--soft)}
+.trace .a b{color:var(--ink);font-weight:600}
+.c{display:inline-grid;place-items:center;min-width:19px;height:19px;padding:0 4px;border-radius:6px;background:var(--pale);color:var(--accent-ink);font:600 11px "JetBrains Mono",ui-monospace,monospace;vertical-align:1px;margin-left:2px}
+.trace svg{width:100%;height:auto;display:block;margin-top:4px}
+.trace svg text{font-family:Inter,sans-serif}
+.gn{fill:var(--card);stroke:var(--ink);stroke-width:1.2}
+.gn.off{stroke:var(--mute);stroke-dasharray:4 4;fill:var(--paper)}
+.gt{fill:var(--ink);font-size:13px;font-weight:600}
+.gs{fill:#2f9d63;font-size:10.5px;font-weight:500;font-family:"JetBrains Mono",monospace!important;letter-spacing:.04em}
+.gs.off{fill:var(--warm)}
+.gt.off{fill:var(--mute);text-decoration:line-through}
+.ge{stroke:var(--accent);stroke-width:1.4;fill:none}
+.gl{fill:var(--accent);font-size:10.5px;font-family:"JetBrains Mono",monospace!important;letter-spacing:.06em}
+.gc{fill:var(--pale)}.gcn{fill:var(--accent-ink);font-size:10.5px;font-weight:600;font-family:"JetBrains Mono",monospace!important}
+.arrowhead{fill:var(--accent)}
+.trace .h{display:flex;gap:12px;align-items:flex-start;padding-top:16px}
+.trace .h span.ok{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:13px}
+.trace .h b{display:block;font-weight:600}.trace .h small{color:var(--soft);font-size:13.5px}
+/* sections */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 24px 48px -28px rgba(14,17,33,.25);border-color:color-mix(in srgb,var(--ink) 25%,var(--line))}
 .card p{margin:0;color:var(--soft);font-size:15.5px}
-.card .fig{font-family:Archivo,sans-serif;font-weight:800;font-size:30px;color:var(--link);line-height:1}
-.fig small{display:block;font:500 13px Inter,sans-serif;color:var(--soft);margin-top:4px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
-.tags span{font-size:13px;background:var(--pale);border-radius:6px;padding:2px 8px}
-.card .go{display:flex;gap:14px;flex-wrap:wrap;font-weight:600;font-size:15px}
-.card .go a{color:var(--link);text-decoration:none}
-.card .go a:hover{text-decoration:underline}
-.star{grid-column:1/-1;background:var(--blue);color:#fff;border:0}
-.star p,.star .fig small,.star .tags span{color:#e4e9ff}.star .fig,.star .go a{color:#fff}.star .tags span{background:rgba(255,255,255,.14)}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px;margin:6px 0}
-.nums b{display:block;font:800 clamp(26px,3.4vw,38px)/1 Archivo,sans-serif}.nums span{font-size:14px;color:#c6d0ff}
-.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px}
-.pillars h3{margin-bottom:8px}.pillars p{margin:0;color:var(--soft)}
-.pillars div{border-top:4px solid var(--accent);padding-top:14px}
-.award{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-@media(max-width:860px){.award{grid-template-columns:minmax(0,1fr)}}
-.award img{width:100%;height:auto;display:block;border-radius:14px}
-.award figure{margin:0}.award figcaption{font-size:13px;color:var(--soft);margin-top:8px}
-.award blockquote{margin:14px 0}
+.card .fig{font:400 42px/1 "Instrument Serif",Georgia,serif;color:var(--ink);letter-spacing:-.01em}
+.fig small{display:block;font:500 11.5px/1.4 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.04em;color:var(--mute);margin-top:8px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.tags span{font:500 11.5px "JetBrains Mono",ui-monospace,monospace;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--soft)}
+.card .go{display:flex;gap:16px;flex-wrap:wrap;font-weight:500;font-size:15px}
+.card .go a{color:var(--link);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s}
+.card .go a:hover{border-bottom-color:currentColor}
+.card .go a::after{content:" ↗";font-size:.85em}
+.star{grid-column:1/-1;background:var(--dark);color:var(--on-dark);border:0;padding:clamp(28px,4vw,48px)}
+.star:hover{transform:none}
+.star h3{font:400 clamp(34px,4vw,48px)/1 "Instrument Serif",Georgia,serif!important;letter-spacing:-.01em}
+.star p,.star .go span{color:var(--on-dark-soft)}.star .go a{color:#fff}
+.star .tags span{border-color:rgba(255,255,255,.18);color:var(--on-dark-soft)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0;margin:14px 0;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14)}
+.nums div{padding:18px 18px 18px 0}
+.nums b{display:block;font:400 clamp(34px,4vw,50px)/1 "Instrument Serif",Georgia,serif;color:#fff}
+.nums span{font:500 11.5px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--on-dark-soft)}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(28px,4vw,56px);counter-reset:p}
+.pillars h3{margin-bottom:10px;font-size:21px}.pillars p{margin:0;color:var(--soft)}
+.pillars div{border-top:1px solid var(--ink);padding-top:20px;counter-increment:p}
+.pillars div::before{content:"0" counter(p);display:block;font:500 12px "JetBrains Mono",ui-monospace,monospace;color:var(--accent);letter-spacing:.1em;margin-bottom:22px}
+.award{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:900px){.award{grid-template-columns:minmax(0,1fr)}}
+.award img{width:100%;height:auto;display:block;border-radius:20px}
+.award figure{margin:0}.award figcaption{font:500 11.5px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.06em;color:var(--mute);margin-top:12px}
+.award h2{margin-bottom:10px!important}
+.award blockquote{margin:22px 0}
 .award .who{color:var(--soft);font-size:15px}
-.me{display:flex;align-items:center;gap:14px;margin-bottom:22px}.me img{width:88px;height:88px;border-radius:50%;border:3px solid #fff;object-fit:cover}.me b{font:700 18px Archivo,sans-serif;display:block}.me span{color:#c6d0ff;font-size:15px}
-.shot{width:100%;height:auto;border-radius:10px;display:block;margin:4px 0}
-.state{font-size:13px;font-weight:600;color:var(--accent)}
-.alt{background:var(--pale)}
-.more{columns:2 300px;gap:32px;padding:0;margin:0;list-style:none}
-.more li{break-inside:avoid;padding:10px 0;border-bottom:1px solid var(--line)}
-.more a{font-weight:600}
+.shot{width:100%;height:auto;border-radius:12px;display:block;margin:6px 0;border:1px solid var(--line)}
+.state{font:500 11px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--warm)}
+.alt{background:var(--paper)}
+.more{columns:2 320px;gap:48px;padding:0;margin:0;list-style:none}
+.more li{break-inside:avoid;padding:16px 0;border-bottom:1px solid var(--line)}
+.more a{font-weight:600;text-decoration:none}
+.more a:hover{color:var(--accent)}
 .more span{color:var(--soft);font-size:15px}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
-@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
-.steps{list-style:none;margin:0;padding:0;border-left:3px solid var(--blue)}
-.steps li{position:relative;padding:0 0 22px 22px}
-.steps li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.steps{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.steps li{position:relative;padding:0 0 24px 26px}
+.steps li::before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1px solid var(--ink)}
 .steps li.now::before{background:var(--accent);border-color:var(--accent)}
-.steps b{display:block}
-.steps span{color:var(--soft);font-size:15px}
-.tools dt{font-weight:700;margin-top:14px}
-.tools dd{margin:2px 0 0;color:var(--soft)}
-blockquote{margin:0 0 18px;font-family:Archivo,sans-serif;font-size:clamp(20px,2.4vw,26px);font-weight:700;line-height:1.25}
-.research p{color:var(--soft);max-width:68ch}
-.li{border:2px dashed var(--line);border-radius:14px;padding:22px}
-footer{background:var(--blue);color:#dfe5ff;font-size:14px}
+.steps b{display:block;font-weight:600}
+.steps span{color:var(--mute);font:500 12px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.04em}
+.tools dt{font:500 11.5px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-top:20px}
+.tools dd{margin:6px 0 0;color:var(--ink)}
+blockquote{margin:0 0 20px;font:italic 400 clamp(24px,2.8vw,34px)/1.2 "Instrument Serif",Georgia,serif;letter-spacing:-.005em}
+.research p{color:var(--soft);max-width:66ch}
+.li{border:1px dashed var(--line);border-radius:20px;padding:26px}
+footer{background:var(--bg);color:var(--mute);font:500 12px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.06em;border-top:1px solid var(--line)}
 footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 </style>
 </head>
@@ -111,9 +152,9 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <header class="band">
  <div class="wrap hero">
   <div>
-   <div class="me"><img src="img/lucas.jpg" width="88" height="88" alt="Foto de Lucas Martins Sorrentino"><div><b>Lucas Martins Sorrentino</b><span class="pt">Engenharia de IA · Curitiba</span><span class="en">AI engineering · Curitiba</span></div></div>
-   <h1 class="pt">Crio e orquestro sistemas agênticos que mostram de onde tiraram cada resposta</h1>
-   <h1 class="en">I build and orchestrate agentic systems that show where every answer came from</h1>
+   <div class="me"><img src="img/lucas.jpg" width="56" height="56" alt="Foto de Lucas Martins Sorrentino"><div><b>Lucas Martins Sorrentino</b><span class="pt">Engenharia de IA · Curitiba</span><span class="en">AI engineering · Curitiba</span></div></div>
+   <h1 class="pt">Crio e orquestro sistemas agênticos que mostram <em>de onde veio cada resposta</em></h1>
+   <h1 class="en">I build and orchestrate agentic systems that show <em>where every answer came from</em></h1>
    <p class="pt">GraphRAG, sistemas multiagente e engenharia de dados com IA para processos regulados e cheios de documentos. Gosto de sistemas que citam a fonte e deixam a decisão com quem é responsável por ela.</p>
    <p class="en">GraphRAG, multi-agent systems and AI data engineering for document-heavy, regulated workflows. I like systems that cite their sources and leave the decision with the person who is accountable for it.</p>
    <p class="pt">No Estúdio de Inovação do TCE-PR, aplico engenharia de dados e IA à auditoria, no projeto AUDIA. Sou servidor da UFPR desde 2017 e venho das Ciências Sociais.</p>
@@ -125,73 +166,34 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <a href="https://www.linkedin.com/in/lucas-martins-sorrentino/">LinkedIn</a>
    </div>
   </div>
-  <svg class="graph" viewBox="0 0 560 440" role="img" aria-label="Regulations linked through an agent to a cited answer and a human decision">
-   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a5bff"/><stop offset="1" stop-color="#1630a8"/></linearGradient>
-   </defs>
-   <rect x="10" y="10" width="540" height="420" rx="28" fill="url(#sky)"/>
-   <g stroke="#9fb2ff" stroke-width="2" fill="none" opacity=".75">
-    <path d="M140 110 C 220 110, 230 200, 290 210"/>
-    <path d="M140 220 C 200 220, 230 215, 290 215"/>
-    <path d="M140 330 C 220 330, 230 230, 290 222"/>
-    <path d="M330 215 C 380 215, 390 150, 430 140"/>
-    <path d="M330 220 C 390 225, 400 300, 430 310" stroke-dasharray="6 6"/>
-   </g>
-   <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
-    <g>
-     <rect x="44" y="76" width="112" height="70" rx="8" fill="#0e1f7a"/>
-     <rect x="38" y="70" width="112" height="70" rx="8" fill="#fff"/>
-     <rect x="52" y="86" width="60" height="7" rx="3" fill="#1d3fd0"/>
-     <rect x="52" y="101" width="82" height="5" rx="2" fill="#c7d0f5"/>
-     <rect x="52" y="112" width="70" height="5" rx="2" fill="#c7d0f5"/>
-     <text x="52" y="132" fill="#10142a" font-size="11">Res. 37/97</text>
-    </g>
-    <g>
-     <rect x="44" y="186" width="112" height="70" rx="8" fill="#0e1f7a"/>
-     <rect x="38" y="180" width="112" height="70" rx="8" fill="#fff"/>
-     <rect x="52" y="196" width="60" height="7" rx="3" fill="#1d3fd0"/>
-     <rect x="52" y="211" width="82" height="5" rx="2" fill="#c7d0f5"/>
-     <rect x="52" y="222" width="70" height="5" rx="2" fill="#c7d0f5"/>
-     <text x="52" y="242" fill="#10142a" font-size="11">Instrução</text>
-    </g>
-    <g>
-     <rect x="44" y="296" width="112" height="70" rx="8" fill="#0e1f7a"/>
-     <rect x="38" y="290" width="112" height="70" rx="8" fill="#fff"/>
-     <rect x="52" y="306" width="60" height="7" rx="3" fill="#1d3fd0"/>
-     <rect x="52" y="321" width="82" height="5" rx="2" fill="#c7d0f5"/>
-     <rect x="52" y="332" width="70" height="5" rx="2" fill="#c7d0f5"/>
-     <text x="52" y="352" fill="#10142a" font-size="11">Regimento</text>
-    </g>
-    <circle cx="310" cy="216" r="34" fill="#0e1f7a"/>
-    <circle cx="310" cy="212" r="34" fill="#fff"/>
-    <circle cx="310" cy="212" r="12" fill="#ff5a3c"/>
-    <text x="310" y="270" text-anchor="middle" fill="#fff">agente</text>
-    <g>
-     <rect x="424" y="96" width="104" height="84" rx="10" fill="#0e1f7a"/>
-     <rect x="420" y="90" width="104" height="84" rx="10" fill="#fff"/>
-     <rect x="434" y="106" width="76" height="6" rx="3" fill="#c7d0f5"/>
-     <rect x="434" y="118" width="64" height="6" rx="3" fill="#c7d0f5"/>
-     <rect x="434" y="136" width="58" height="22" rx="11" fill="#ff5a3c"/>
-     <text x="463" y="151" text-anchor="middle" fill="#fff" font-size="11">fonte</text>
-    </g>
-    <text x="472" y="198" text-anchor="middle" fill="#fff">resposta</text>
-    <g>
-     <rect x="424" y="276" width="104" height="66" rx="10" fill="#0e1f7a"/>
-     <rect x="420" y="270" width="104" height="66" rx="10" fill="#ffd9d1"/>
-     <circle cx="446" cy="296" r="10" fill="#10142a"/>
-     <rect x="438" y="310" width="16" height="16" rx="5" fill="#10142a"/>
-     <rect x="464" y="292" width="46" height="6" rx="3" fill="#10142a" opacity=".5"/>
-     <rect x="464" y="306" width="36" height="6" rx="3" fill="#10142a" opacity=".5"/>
-    </g>
-    <text x="472" y="362" text-anchor="middle" fill="#fff">decisão humana</text>
-    <text x="96" y="404" text-anchor="middle" fill="#c6d0ff" font-weight="500">normas</text>
-   </g>
-  </svg>
+  <figure class="trace" style="margin:0" role="img" aria-label="Illustration: an agent answers a question about which rule applies, cites three regulations, shows how they relate and which one was revoked, and hands the draft to a person for review">
+   <div class="top"><span><i></i><span class="pt">Rastro da resposta</span><span class="en">Answer trace</span></span><span class="pt">3 fontes</span><span class="en">3 sources</span></div>
+   <div class="row"><span class="lbl"><span class="pt">Pergunta</span><span class="en">Question</span></span>
+    <div class="q"><span class="pt">Qual norma rege este pedido, e ela ainda vale?</span><span class="en">Which rule governs this request, and is it still in force?</span></div></div>
+   <div class="row"><span class="lbl"><span class="pt">Resposta com fontes</span><span class="en">Grounded answer</span></span>
+    <div class="a"><span class="pt">Vale a <b>Resolução 37/97</b>, com a alteração da <b>Resolução 12/22</b><span class="c">1</span><span class="c">2</span>. A Portaria 08/15 não se aplica mais: foi revogada<span class="c">3</span>.</span><span class="en"><b>Resolution 37/97</b> governs it, as amended by <b>Resolution 12/22</b><span class="c">1</span><span class="c">2</span>. Ordinance 08/15 no longer applies: it was revoked<span class="c">3</span>.</span></div></div>
+   <div class="row"><span class="lbl"><span class="pt">Grafo de normas</span><span class="en">Rule graph</span></span>
+    <svg viewBox="0 0 440 150" aria-hidden="true">
+     <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrowhead" d="M0 0L10 5L0 10z"/></marker></defs>
+     <path class="ge" d="M286 38 H160" marker-end="url(#ah)"/>
+     <path class="ge" d="M352 62 C352 92 330 108 300 110" marker-end="url(#ah)"/>
+     <text class="gl" x="223" y="30" text-anchor="middle"><tspan class="pt">ALTERA</tspan><tspan class="en">AMENDS</tspan></text>
+     <text class="gl" x="364" y="96"><tspan class="pt">REVOGA</tspan><tspan class="en">REVOKES</tspan></text>
+     <rect class="gn" x="8" y="14" width="150" height="50" rx="10"/><circle class="gc" cx="140" cy="14" r="10"/><text class="gcn" x="140" y="18" text-anchor="middle">1</text>
+     <text class="gt" x="22" y="36">Res. 37/97</text><text class="gs" x="22" y="53"><tspan class="pt">● EM VIGOR</tspan><tspan class="en">● IN FORCE</tspan></text>
+     <rect class="gn" x="288" y="14" width="144" height="50" rx="10"/><circle class="gc" cx="414" cy="14" r="10"/><text class="gcn" x="414" y="18" text-anchor="middle">2</text>
+     <text class="gt" x="302" y="36">Res. 12/22</text><text class="gs" x="302" y="53"><tspan class="pt">● EM VIGOR</tspan><tspan class="en">● IN FORCE</tspan></text>
+     <rect class="gn off" x="150" y="88" width="150" height="50" rx="10"/><circle class="gc" cx="282" cy="88" r="10"/><text class="gcn" x="282" y="92" text-anchor="middle">3</text>
+     <text class="gt off" x="164" y="110">Port. 08/15</text><text class="gs off" x="164" y="127"><tspan class="pt">○ REVOGADA</tspan><tspan class="en">○ REVOKED</tspan></text>
+    </svg></div>
+   <div class="h"><span class="ok">✓</span><div><b class="pt">Revisão humana</b><b class="en">Human review</b><small class="pt">O rascunho vai para quem responde pela decisão.</small><small class="en">The draft goes to the person accountable for the decision.</small></div></div>
+  </figure>
  </div>
 </header>
 
 <section class="band alt" id="foco">
  <div class="wrap">
+  <p class="eyebrow">01 · <span class="pt">Foco</span><span class="en">Focus</span></p>
   <h2><span class="pt">O que eu faço</span><span class="en">What I do</span></h2>
   <div class="pillars">
    <div><h3>GraphRAG</h3>
@@ -214,7 +216,8 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
    <figcaption class="pt">Entrega do prêmio, TCE-PR, 2026</figcaption><figcaption class="en">Award ceremony, TCE-PR, 2026</figcaption>
   </figure>
   <div>
-   <h2 style="margin-bottom:8px"><span class="pt">Prêmio Servidor Inovador 2026</span><span class="en">Innovative Public Servant Award 2026</span></h2>
+   <p class="eyebrow">02 · <span class="pt">Reconhecimento</span><span class="en">Recognition</span></p>
+  <h2 style="margin-bottom:8px"><span class="pt">Prêmio Servidor Inovador 2026</span><span class="en">Innovative Public Servant Award 2026</span></h2>
    <p class="pt" style="color:var(--soft);margin:0">Tribunal de Contas do Estado do Paraná (TCE-PR)</p>
    <p class="en" style="color:var(--soft);margin:0">Paraná State Court of Audit (TCE-PR)</p>
    <blockquote class="pt">Auditoria Inteligente: inovação no processo de auditoria com uso de inteligência artificial como suporte à tomada de decisão</blockquote>
@@ -228,10 +231,11 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 
 <section class="band" id="projetos">
  <div class="wrap">
+  <p class="eyebrow">03 · <span class="pt">Trabalho</span><span class="en">Work</span></p>
   <h2><span class="pt">Projetos em destaque</span><span class="en">Featured projects</span></h2>
   <div class="grid" id="cards">
    <article class="card star">
-    <h3 style="font-size:clamp(24px,3vw,32px)">UFPR GraphRAG</h3>
+    <h3>UFPR GraphRAG</h3>
     <p class="pt">Consulta às normas da UFPR e aos documentos do curso de Design Gráfico com um banco só: o Neo4j guarda o grafo e os vetores. O agente cita a fonte de cada afirmação e diz se a norma vale, mas não decide pedidos. Quatro portas de entrada: página com chat e visualização do grafo, API com busca semântica e Cypher só de leitura, servidor MCP para agentes e um agente em LangChain no Colab.</p>
     <p class="en">Search over UFPR regulations and the Graphic Design course documents with a single database: Neo4j holds both the graph and the vectors. The agent cites the source of every claim and says whether a rule is in force, but never decides requests. Four ways in: a page with chat and graph view, an API with semantic search and read-only Cypher, an MCP server for agents, and a LangChain agent on Colab.</p>
     <div class="nums">
@@ -240,11 +244,11 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
      <div><b>5.304</b><span class="pt">citações entre normas</span><span class="en">citations between rules</span></div>
      <div><b>4.712</b><span class="pt">testes</span><span class="en">tests</span></div>
     </div>
-    <div class="go"><a href="https://ufpr-graphrag.tail9f5159.ts.net">Demo</a><a href="https://github.com/lucasmsorrentino/agente-normas-ufpr"><span class="pt">Agente</span><span class="en">Agent</span></a><a href="https://github.com/lucasmsorrentino/busca-normas-ufpr"><span class="pt">Estudo de busca</span><span class="en">Retrieval study</span></a><span class="pt" style="opacity:.8">código abre em breve</span><span class="en" style="opacity:.8">code opening soon</span></div>
+    <div class="go"><a href="https://ufpr-graphrag.tail9f5159.ts.net">Demo</a><a href="https://github.com/lucasmsorrentino/agente-normas-ufpr"><span class="pt">Agente</span><span class="en">Agent</span></a><a href="https://github.com/lucasmsorrentino/busca-normas-ufpr"><span class="pt">Estudo de busca</span><span class="en">Retrieval study</span></a><span class="pt">código abre em breve</span><span class="en">code opening soon</span></div>
     <div class="tags"><span>Neo4j</span><span>GraphRAG</span><span>FastAPI</span><span>MCP</span><span>LangGraph</span><span>embeddinggemma</span><span>Oracle Cloud</span></div>
    </article>
    <article class="card" style="grid-column:1/-1">
-    <h3 style="font-size:clamp(22px,2.6vw,28px)">CMEI Conecta <span style="font-weight:500;color:var(--soft);font-size:16px">appCreche</span></h3>
+    <h3 style="font:400 clamp(30px,3.4vw,40px)/1 'Instrument Serif',Georgia,serif">CMEI Conecta <span style="font-weight:500;color:var(--soft);font-size:16px">appCreche</span></h3>
     <img class="shot" src="img/cmei-conecta-telas.jpg" width="1400" height="601" alt="Telas do app CMEI Conecta: entrada, avisos, rotina, saúde e agenda" loading="lazy">
     <p class="pt">Agenda digital entre creche pública e famílias, nascida num projeto de extensão. A equipe publica avisos e registra rotina e saúde; cada família vê só o que é dos próprios filhos, com a regra garantida na API. Tem modo demonstração que roda no navegador.</p>
     <p class="en">Digital diary between public daycare centers and families, born in a university outreach project. Staff post notices and log routines and health; each family sees only their own children, enforced in the API. Includes a demo mode that runs in the browser.</p>
@@ -265,7 +269,8 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <section class="band research" id="pesquisa">
  <div class="wrap two">
   <div>
-   <h2><span class="pt">Pesquisa</span><span class="en">Research</span></h2>
+   <p class="eyebrow">04 · <span class="pt">Pesquisa</span><span class="en">Research</span></p>
+  <h2><span class="pt">Pesquisa</span><span class="en">Research</span></h2>
    <blockquote class="pt">Agentes de IA generativa para automação de processos burocráticos: fundamentos científicos e estratégia de auto-otimização</blockquote>
    <blockquote class="en">Generative AI agents for automating bureaucratic processes: scientific foundations and a self-optimization strategy</blockquote>
    <p class="pt">TCC da especialização em IA Aplicada, UFPR, 2026. Orientador: Prof. Dr. Jaime Wojciechowski.</p>
@@ -286,7 +291,8 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <section class="band alt" id="trajetoria">
  <div class="wrap two">
   <div>
-   <h2><span class="pt">Trajetória</span><span class="en">Path</span></h2>
+   <p class="eyebrow">05 · <span class="pt">Trajetória</span><span class="en">Path</span></p>
+  <h2><span class="pt">Trajetória</span><span class="en">Path</span></h2>
    <ol class="steps">
     <li><b class="pt">Bacharelado em Ciências Sociais, UFPR</b><b class="en">BA in Social Sciences, UFPR</b><span>2006–2012</span></li>
     <li><b class="pt">IBGE: pesquisas domiciliares e base territorial</b><b class="en">IBGE: household surveys and territorial mapping</b><span class="pt">3 anos</span><span class="en">3 years</span></li>
@@ -320,12 +326,13 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <section class="band" id="contato">
  <div class="wrap two">
   <div>
-   <h2><span class="pt">Vamos conversar</span><span class="en">Let's talk</span></h2>
+   <p class="eyebrow">06 · <span class="pt">Contato</span><span class="en">Contact</span></p>
+  <h2><span class="pt">Vamos conversar</span><span class="en">Let's talk</span></h2>
    <p class="pt">O caminho mais rápido é o LinkedIn. O código está no GitHub.</p>
    <p class="en">LinkedIn is the fastest way to reach me. The code is on GitHub.</p>
    <div class="cta" style="--x:1">
-    <a href="https://www.linkedin.com/in/lucas-martins-sorrentino/" style="border-color:var(--blue);color:var(--blue)">LinkedIn</a>
-    <a href="https://github.com/lucasmsorrentino" style="border-color:var(--blue);color:var(--blue)">GitHub</a>
+    <a href="https://www.linkedin.com/in/lucas-martins-sorrentino/">LinkedIn</a>
+    <a href="https://github.com/lucasmsorrentino">GitHub</a>
    </div>
   </div>
   <div class="li">
@@ -336,7 +343,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
  </div>
 </section>
 
-<footer class="band" style="padding-block:24px">
+<footer class="band" style="padding-block:28px">
  <div class="wrap">
   <span>Lucas Martins Sorrentino</span>
   <span class="pt">Atualizado em dezembro de 2026</span><span class="en">Updated December 2026</span>
