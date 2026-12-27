@@ -137,6 +137,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
    <a href="#foco"><span class="pt">Foco</span><span class="en">Focus</span></a>
    <a href="#premio"><span class="pt">Prêmio</span><span class="en">Award</span></a>
    <a href="#projetos"><span class="pt">Projetos</span><span class="en">Projects</span></a>
+   <a href="#outros"><span class="pt">Outros</span><span class="en">Beyond AI</span></a>
    <a href="#pesquisa"><span class="pt">Pesquisa</span><span class="en">Research</span></a>
    <a href="#trajetoria"><span class="pt">Trajetória</span><span class="en">Path</span></a>
    <a href="#contato"><span class="pt">Contato</span><span class="en">Contact</span></a>
@@ -153,8 +154,8 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
    <h1 class="en">I build and orchestrate agentic systems that show <em>where every answer came from</em></h1>
    <p class="pt">GraphRAG, sistemas multiagente e engenharia de dados com IA para processos regulados e cheios de documentos. Gosto de sistemas que citam a fonte e deixam a decisão com quem é responsável por ela.</p>
    <p class="en">GraphRAG, multi-agent systems and AI data engineering for document-heavy, regulated workflows. I like systems that cite their sources and leave the decision with the person who is accountable for it.</p>
-   <p class="pt">No Estúdio de Inovação do TCE-PR, aplico engenharia de dados e IA à auditoria, no projeto AUDIA. Sou servidor da UFPR desde 2017 e venho das Ciências Sociais.</p>
-   <p class="en">At the Innovation Studio of the Paraná State Court of Audit (TCE-PR), I apply data engineering and AI to audit work in the AUDIA project. I've been a public servant at UFPR since 2017, and my background is in the social sciences.</p>
+   <p class="pt">No Estúdio de Inovação do TCE-PR, aplico engenharia de dados e de IA à auditoria, no projeto AUDIA. Sou servidor da UFPR desde 2017 e venho das Ciências Sociais.</p>
+   <p class="en">At the Innovation Studio of the Paraná State Court of Audit (TCE-PR), I apply data and AI engineering to audit work in the AUDIA project. I've been a public servant at UFPR since 2017, and my background is in the social sciences.</p>
    <p class="where">Curitiba, Brasil · UTC−3</p>
    <div class="cta">
     <a class="main" href="#projetos"><span class="pt">Ver projetos</span><span class="en">See projects</span></a>
@@ -985,7 +986,16 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <div class="go"><a href="https://ufpr-graphrag.tail9f5159.ts.net">Demo</a><a href="https://github.com/lucasmsorrentino/agente-normas-ufpr"><span class="pt">Agente</span><span class="en">Agent</span></a><a href="https://github.com/lucasmsorrentino/busca-normas-ufpr"><span class="pt">Estudo de busca</span><span class="en">Retrieval study</span></a><span class="pt">código abre em breve</span><span class="en">code opening soon</span></div>
     <div class="tags"><span>Neo4j</span><span>GraphRAG</span><span>FastAPI</span><span>MCP</span><span>LangGraph</span><span>embeddinggemma</span><span>Oracle Cloud</span></div>
    </article>
-   <article class="card" style="grid-column:1/-1">
+  </div>
+ </div>
+</section>
+
+<section class="band" id="outros">
+ <div class="wrap">
+  <p class="eyebrow">· <span class="pt">Fora da IA</span><span class="en">Beyond AI</span></p>
+  <h2><span class="pt">Também construí</span><span class="en">Also built</span></h2>
+  <div class="grid" id="outros-cards">
+   <article class="card">
     <h3 style="font:400 clamp(30px,3.4vw,40px)/1 'Instrument Serif',Georgia,serif">CMEI Conecta <span style="font-weight:500;color:var(--soft);font-size:16px">appCreche</span></h3>
     <img class="shot" src="img/cmei-conecta-telas.jpg" width="1400" height="601" alt="Telas do app CMEI Conecta: entrada, avisos, rotina, saúde e agenda" loading="lazy">
     <p class="pt">Agenda digital entre creche pública e famílias, nascida num projeto de extensão. A equipe publica avisos e registra rotina e saúde; cada família vê só o que é dos próprios filhos, com a regra garantida na API. Tem modo demonstração que roda no navegador.</p>
@@ -1103,14 +1113,22 @@ const P = [
   pt:"Estudo: a ementa oficial acha a resolução? Compara TF-IDF, BM25, vetores, fusões e reordenamento por LLM nos atos dos conselhos da UFPR.",
   en:"Study: does the official summary find the resolution? Compares TF-IDF, BM25, vectors, fusion and LLM re-ranking on UFPR council acts.",
   tags:["BM25","RRF","embeddings","CI"],statept:"em andamento",stateen:"in progress"},
+ {n:"AgenteAgenda",fig:"104",figpt:"testes; uma chamada de LLM por mensagem, presa a uma taxonomia fechada",figen:"tests; one LLM call per message, clamped to a closed taxonomy",
+  pt:"Agente pessoal no Telegram: entende pedidos em português, mexe no Google Calendar e na base de notas (Obsidian), classifica, lembra e responde perguntas sobre a agenda.",
+  en:"Personal Telegram agent: understands requests in plain Portuguese, edits Google Calendar and the notes vault (Obsidian), classifies, reminds and answers questions about the agenda.",
+  tags:["Claude Code headless","APScheduler","Google Calendar","pytest"]},
  {n:"monitor_concursos_ti",fig:"272",figpt:"testes automatizados",figen:"automated tests",
   pt:"Monitor híbrido (determinístico + LLM) de três fontes de concursos: deduplica órgãos e só avisa no Telegram quando a fase avança.",
   en:"Hybrid deterministic + LLM monitor across three public exam sources: deduplicates agencies and alerts on Telegram only when the stage advances.",
   tags:["LangChain","LiteLLM","SQLite","Telegram"]},
- {n:"AI_Personal_Trainer_App",fig:"IA propõe",figpt:"regras em código validam",figen:"code rules validate",
+ {n:"AI_Personal_Trainer_App",fig:"LLM + rules",figpt:"a IA propõe, regras em código validam",figen:"the model proposes, code rules validate",
   pt:"Treinador de força pessoal: o LLM planeja os ciclos, um validador aplica as regras e um app Flutter (fork do wger) treina offline no Android.",
   en:"Personal strength coach: the LLM plans the cycles, a validator enforces the rules and a Flutter app (wger fork) trains offline on Android.",
   tags:["Python","Flutter","PowerSync","Docker"],statept:"em andamento",stateen:"in progress"},
+ {n:"GenAI-LangChain-AgenteAvaliador",title:"Review triage + eval",fig:"30",figpt:"casos difíceis rotulados: ironia, mistos e injeção de instrução",figen:"hard labeled cases: sarcasm, mixed reviews and prompt injection",
+  pt:"Classifica avaliações com um modelo local e responde conforme o sentimento, e mede o classificador: acurácia, F1, calibração da confiança e acerto por categoria.",
+  en:"Classifies reviews with a local model and drafts a reply by sentiment, then measures the classifier: accuracy, F1, confidence calibration and accuracy by category.",
+  tags:["LangChain","Ollama","Pydantic","LLM eval"]},
  {n:"pklot-troca-lm-head",fig:"0,9929",figpt:"F1 ao trocar de estacionamento (MobileNet: 0,9442)",figen:"F1 across parking lots (MobileNet: 0.9442)",
   pt:"Troca a LM Head do GIT por uma cabeça binária para dizer se a vaga está livre, comparada a uma MobileNetV3 no PKLot.",
   en:"Swaps GIT's LM head for a binary head to classify parking spots, compared with a MobileNetV3 on PKLot.",
@@ -1118,31 +1136,34 @@ const P = [
  {n:"observatorio-digital-bigdata-arch",fig:"Lambda",figpt:"arquitetura de big data",figen:"big data architecture",
   pt:"Arquitetura para monitorar desinformação e redes de bots em mídias sociais.",
   en:"Architecture for monitoring disinformation and bot networks on social media.",
-  tags:["Kafka","Spark","HDFS","Neo4j"]},
- {n:"coachman",fig:"Jogar",figpt:"Python no navegador via WebAssembly",figen:"Python in the browser via WebAssembly",
+  tags:["Kafka","Spark","HDFS","Neo4j"]}
+
+];
+const O = [
+ {n:"coachman",fig:"pygame → web",figpt:"Python no navegador via WebAssembly",figen:"Python in the browser via WebAssembly",
   pt:"Jogo de labirinto brasileiro em pygame, com a IA de cada perseguidor explicada e um modo Raio-X que mostra o alvo em tempo real.",
   en:"Brazilian maze game in pygame, with each chaser's AI explained and an X-ray mode that shows its target live.",
   tags:["pygame-ce","WebAssembly","GitHub Pages"],extra:[["Jogar / Play","https://lucasmsorrentino.github.io/coachman/"]]}
 ];
 const M = [
- ["AgenteAgenda","Agente no Telegram com Google Calendar e Anytype","Telegram agent with Google Calendar and Anytype"],
  ["ProdGenAI","Chatbot com Llama 3.3 70B em produção numa VM ARM","Llama 3.3 70B chatbot in production on an ARM VM"],
  ["visuDados-storyTelling","Desigualdades raciais em internações do SUS","Racial inequalities in SUS hospital admissions"],
  ["NLP","NLP clássico: TF-IDF, LSA e k-means","Classic NLP: TF-IDF, LSA and k-means"],
- ["GenAI-LangChain-AgenteAvaliador","Agente avaliador de reviews com LangChain e Ollama","Review-grading agent with LangChain and Ollama"],
  ["monitor_c3sl","Monitor de site com hash e alertas no Telegram","Website monitor with hashing and Telegram alerts"],
   ["genaiufpr-fastapi","API guiada com FastAPI e open-meteo","Guided FastAPI exercise with open-meteo"]
 ];
 const gh = n => "https://github.com/lucasmsorrentino/" + n;
-document.getElementById("cards").insertAdjacentHTML("beforeend", P.map(p => `
+const card = p => `
  <article class="card">
   <div class="fig">${p.fig}<small><span class="pt">${p.figpt}</span><span class="en">${p.figen}</span></small></div>
-  <h3>${p.n}</h3>
+  <h3>${p.title || p.n}</h3>
   ${p.statept ? `<span class="state"><span class="pt">${p.statept}</span><span class="en">${p.stateen}</span></span>` : ""}
   <p class="pt">${p.pt}</p><p class="en">${p.en}</p>
   <div class="go"><a href="${gh(p.n)}"><span class="pt">Código</span><span class="en">Code</span></a>${(p.extra||[]).map(e => `<a href="${e[1]}">${e[0]}</a>`).join("")}</div>
   <div class="tags">${p.tags.map(t => `<span>${t}</span>`).join("")}</div>
- </article>`).join(""));
+ </article>`;
+document.getElementById("cards").insertAdjacentHTML("beforeend", P.map(card).join(""));
+document.getElementById("outros-cards").insertAdjacentHTML("beforeend", O.map(card).join(""));
 document.getElementById("more").innerHTML = M.map(m => `<li><a href="${gh(m[0])}">${m[0]}</a><br><span class="pt">${m[1]}</span><span class="en">${m[2]}</span></li>`).join("");
 const root = document.documentElement;
 const setLang = l => { root.dataset.lang = l; root.lang = l === "en" ? "en" : "pt-BR"; try { localStorage.setItem("lang", l) } catch (e) {} };
