@@ -43,6 +43,7 @@ header.band{border-top:0;padding-top:clamp(48px,7vw,104px)}
 .hero p{font-size:17.5px;max-width:58ch;margin:0 0 14px;color:var(--soft)}
 .where{font:500 12.5px "JetBrains Mono",ui-monospace,monospace!important;letter-spacing:.06em;color:var(--mute)!important;margin-top:22px!important}
 .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+[hidden]{display:none!important}
 .cta a{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:500;font-size:15px;text-decoration:none;border:1px solid var(--line);background:var(--card);transition:background .2s,border-color .2s,color .2s}
 .cta a.main{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .cta a:hover{border-color:var(--ink)}
@@ -1014,6 +1015,62 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     </div>
     <figure><img src="img/trainer-architecture.svg" alt="Architecture: the Android app trains offline; the home server runs wger, PowerSync, PostgreSQL and the Coach service, which calls the LLM through LiteLLM" loading="lazy"><figcaption class="pt">A IA propõe, regras em código validam.</figcaption><figcaption class="en">The model proposes, code rules validate.</figcaption></figure>
    </article>
+ <article class="card">
+  <div class="fig">Colab<small><span class="pt">roda com modelo aberto, sem chave de API</span><span class="en">runs on an open model, no API key</span></small></div>
+  <h3>agente-normas-ufpr</h3>
+  
+  <p class="pt">Assistente que responde sobre as normas da UFPR e do curso de Design Gráfico: cita a norma, diz se ela vale hoje e nunca decide o pedido.</p><p class="en">Assistant that answers questions about UFPR regulations: it cites the rule, says whether it is in force today and never decides the request.</p>
+  <div class="go"><a href="https://github.com/lucasmsorrentino/agente-normas-ufpr"><span class="pt">Código</span><span class="en">Code</span></a><a href="https://colab.research.google.com/github/lucasmsorrentino/agente-normas-ufpr/blob/main/notebook/agente_ufpr_graphrag.ipynb">Colab</a></div>
+  <div class="tags"><span>LangChain</span><span>LangGraph</span><span>MCP</span><span>Ollama</span><span>pytest</span></div>
+ </article>
+ <article class="card">
+  <div class="fig">35.359<small><span class="pt">trechos de ~3.400 normas, com citação obrigatória</span><span class="en">chunks from ~3,400 regulations, citation required</span></small></div>
+  <h3>ufpr-rag-api</h3>
+  
+  <p class="pt">Perguntas e respostas sobre normas da UFPR em duas VMs na Oracle Cloud: o modelo fica numa rede privada, sem porta exposta.</p><p class="en">Q&A over UFPR regulations on two Oracle Cloud VMs: the model sits on a private network with no exposed port.</p>
+  <div class="go"><a href="https://github.com/lucasmsorrentino/ufpr-rag-api"><span class="pt">Código</span><span class="en">Code</span></a><a href="https://ufpr-rag.tail9f5159.ts.net">App</a></div>
+  <div class="tags"><span>FastAPI</span><span>LanceDB</span><span>e5-large</span><span>NVIDIA NIM</span></div>
+ </article>
+ <article class="card">
+  <div class="fig">TF-IDF → LLM<small><span class="pt">escada de métodos de busca</span><span class="en">a ladder of retrieval methods</span></small></div>
+  <h3>busca-normas-ufpr</h3>
+  <span class="state"><span class="pt">em andamento</span><span class="en">in progress</span></span>
+  <p class="pt">Estudo: a ementa oficial acha a resolução? Compara TF-IDF, BM25, vetores, fusões e reordenamento por LLM nos atos dos conselhos da UFPR.</p><p class="en">Study: does the official summary find the resolution? Compares TF-IDF, BM25, vectors, fusion and LLM re-ranking on UFPR council acts.</p>
+  <div class="go"><a href="https://github.com/lucasmsorrentino/busca-normas-ufpr"><span class="pt">Código</span><span class="en">Code</span></a></div>
+  <div class="tags"><span>BM25</span><span>RRF</span><span>embeddings</span><span>CI</span></div>
+ </article>
+ <article class="card">
+  <div class="fig">272<small><span class="pt">testes automatizados</span><span class="en">automated tests</span></small></div>
+  <h3>monitor_concursos_ti</h3>
+  
+  <p class="pt">Monitor híbrido (determinístico + LLM) de três fontes de concursos: deduplica órgãos e só avisa no Telegram quando a fase avança.</p><p class="en">Hybrid deterministic + LLM monitor across three public exam sources: deduplicates agencies and alerts on Telegram only when the stage advances.</p>
+  <div class="go"><a href="https://github.com/lucasmsorrentino/monitor_concursos_ti"><span class="pt">Código</span><span class="en">Code</span></a></div>
+  <div class="tags"><span>LangChain</span><span>LiteLLM</span><span>SQLite</span><span>Telegram</span></div>
+ </article>
+ <article class="card">
+  <div class="fig">30<small><span class="pt">casos difíceis rotulados: ironia, mistos e injeção de instrução</span><span class="en">hard labeled cases: sarcasm, mixed reviews and prompt injection</span></small></div>
+  <h3>Review triage + eval</h3>
+  
+  <p class="pt">Classifica avaliações com um modelo local e responde conforme o sentimento, e mede o classificador: acurácia, F1, calibração da confiança e acerto por categoria.</p><p class="en">Classifies reviews with a local model and drafts a reply by sentiment, then measures the classifier: accuracy, F1, confidence calibration and accuracy by category.</p>
+  <div class="go"><a href="https://github.com/lucasmsorrentino/GenAI-LangChain-AgenteAvaliador"><span class="pt">Código</span><span class="en">Code</span></a></div>
+  <div class="tags"><span>LangChain</span><span>Ollama</span><span>Pydantic</span><span>LLM eval</span></div>
+ </article>
+ <article class="card">
+  <div class="fig">0,9929<small><span class="pt">F1 ao trocar de estacionamento (MobileNet: 0,9442)</span><span class="en">F1 across parking lots (MobileNet: 0.9442)</span></small></div>
+  <h3>pklot-troca-lm-head</h3>
+  
+  <p class="pt">Troca a LM Head do GIT por uma cabeça binária para dizer se a vaga está livre, comparada a uma MobileNetV3 no PKLot.</p><p class="en">Swaps GIT's LM head for a binary head to classify parking spots, compared with a MobileNetV3 on PKLot.</p>
+  <div class="go"><a href="https://github.com/lucasmsorrentino/pklot-troca-lm-head"><span class="pt">Código</span><span class="en">Code</span></a></div>
+  <div class="tags"><span>PyTorch</span><span>Transformers</span><span>PKLot</span></div>
+ </article>
+ <article class="card">
+  <div class="fig">Lambda<small><span class="pt">arquitetura de big data</span><span class="en">big data architecture</span></small></div>
+  <h3>observatorio-digital-bigdata-arch</h3>
+  
+  <p class="pt">Arquitetura para monitorar desinformação e redes de bots em mídias sociais.</p><p class="en">Architecture for monitoring disinformation and bot networks on social media.</p>
+  <div class="go"><a href="https://github.com/lucasmsorrentino/observatorio-digital-bigdata-arch"><span class="pt">Código</span><span class="en">Code</span></a></div>
+  <div class="tags"><span>Kafka</span><span>Spark</span><span>HDFS</span><span>Neo4j</span></div>
+ </article>
   </div>
  </div>
 </section>
@@ -1031,6 +1088,14 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <div class="go"><a href="https://github.com/lucasmsorrentino/appCreche"><span class="pt">Código</span><span class="en">Code</span></a></div>
     <div class="tags"><span>Flutter</span><span>FastAPI</span><span>SQLModel</span><span>JWT</span><span>pytest</span><span>GitHub Actions</span></div>
    </article>
+ <article class="card">
+  <div class="fig">pygame → web<small><span class="pt">Python no navegador via WebAssembly</span><span class="en">Python in the browser via WebAssembly</span></small></div>
+  <h3>coachman</h3>
+  
+  <p class="pt">Jogo de labirinto brasileiro em pygame, com a IA de cada perseguidor explicada e um modo Raio-X que mostra o alvo em tempo real.</p><p class="en">Brazilian maze game in pygame, with each chaser's AI explained and an X-ray mode that shows its target live.</p>
+  <div class="go"><a href="https://github.com/lucasmsorrentino/coachman"><span class="pt">Código</span><span class="en">Code</span></a><a href="https://lucasmsorrentino.github.io/coachman/">Jogar / Play</a></div>
+  <div class="tags"><span>pygame-ce</span><span>WebAssembly</span><span>GitHub Pages</span></div>
+ </article>
   </div>
  </div>
 </section>
@@ -1038,7 +1103,13 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <section class="band alt">
  <div class="wrap">
   <h2><span class="pt">Mais no GitHub</span><span class="en">More on GitHub</span></h2>
-  <ul class="more" id="more"></ul>
+  <ul class="more" id="more">
+   <li><a href="https://github.com/lucasmsorrentino/ProdGenAI">ProdGenAI</a><br><span class="pt">Chatbot com Llama 3.3 70B em produção numa VM ARM</span><span class="en">Llama 3.3 70B chatbot in production on an ARM VM</span></li>
+   <li><a href="https://github.com/lucasmsorrentino/visuDados-storyTelling">visuDados-storyTelling</a><br><span class="pt">Desigualdades raciais em internações do SUS</span><span class="en">Racial inequalities in SUS hospital admissions</span></li>
+   <li><a href="https://github.com/lucasmsorrentino/NLP">NLP</a><br><span class="pt">NLP clássico: TF-IDF, LSA e k-means</span><span class="en">Classic NLP: TF-IDF, LSA and k-means</span></li>
+   <li><a href="https://github.com/lucasmsorrentino/monitor_c3sl">monitor_c3sl</a><br><span class="pt">Monitor de site com hash e alertas no Telegram</span><span class="en">Website monitor with hashing and Telegram alerts</span></li>
+   <li><a href="https://github.com/lucasmsorrentino/genaiufpr-fastapi">genaiufpr-fastapi</a><br><span class="pt">API guiada com FastAPI e open-meteo</span><span class="en">Guided FastAPI exercise with open-meteo</span></li>
+  </ul>
  </div>
 </section>
 
@@ -1104,9 +1175,11 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div>
    <p class="eyebrow">06 · <span class="pt">Contato</span><span class="en">Contact</span></p>
   <h2><span class="pt">Vamos conversar</span><span class="en">Let's talk</span></h2>
-   <p class="pt">O caminho mais rápido é o LinkedIn. O código está no GitHub.</p>
-   <p class="en">LinkedIn is the fastest way to reach me. The code is on GitHub.</p>
+   <p class="pt">Escreva por e-mail ou pelo LinkedIn. O código está no GitHub.</p>
+   <p class="en">Write by email or on LinkedIn. The code is on GitHub.</p>
+   <p class="mail" style="font:500 14px 'JetBrains Mono',ui-monospace,monospace;color:var(--soft)" hidden></p>
    <div class="cta" style="--x:1">
+    <a class="mail" hidden>E-mail</a>
     <a href="https://www.linkedin.com/in/lucas-martins-sorrentino/">LinkedIn</a>
     <a href="https://github.com/lucasmsorrentino">GitHub</a>
    </div>
@@ -1128,66 +1201,12 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 
 <script>
 {
-const P = [
- {n:"agente-normas-ufpr",fig:"Colab",figpt:"roda com modelo aberto, sem chave de API",figen:"runs on an open model, no API key",
-  pt:"Assistente que responde sobre as normas da UFPR e do curso de Design Gráfico: cita a norma, diz se ela vale hoje e nunca decide o pedido.",
-  en:"Assistant that answers questions about UFPR regulations: it cites the rule, says whether it is in force today and never decides the request.",
-  tags:["LangChain","LangGraph","MCP","Ollama","pytest"],extra:[["Colab","https://colab.research.google.com/github/lucasmsorrentino/agente-normas-ufpr/blob/main/notebook/agente_ufpr_graphrag.ipynb"]]},
- {n:"ufpr-rag-api",fig:"35.359",figpt:"trechos de ~3.400 normas, com citação obrigatória",figen:"chunks from ~3,400 regulations, citation required",
-  pt:"Perguntas e respostas sobre normas da UFPR em duas VMs na Oracle Cloud: o modelo fica numa rede privada, sem porta exposta.",
-  en:"Q&A over UFPR regulations on two Oracle Cloud VMs: the model sits on a private network with no exposed port.",
-  tags:["FastAPI","LanceDB","e5-large","NVIDIA NIM"],extra:[["App","https://ufpr-rag.tail9f5159.ts.net"]]},
- {n:"busca-normas-ufpr",fig:"TF-IDF → LLM",figpt:"escada de métodos de busca",figen:"a ladder of retrieval methods",
-  pt:"Estudo: a ementa oficial acha a resolução? Compara TF-IDF, BM25, vetores, fusões e reordenamento por LLM nos atos dos conselhos da UFPR.",
-  en:"Study: does the official summary find the resolution? Compares TF-IDF, BM25, vectors, fusion and LLM re-ranking on UFPR council acts.",
-  tags:["BM25","RRF","embeddings","CI"],statept:"em andamento",stateen:"in progress"},
- {n:"monitor_concursos_ti",fig:"272",figpt:"testes automatizados",figen:"automated tests",
-  pt:"Monitor híbrido (determinístico + LLM) de três fontes de concursos: deduplica órgãos e só avisa no Telegram quando a fase avança.",
-  en:"Hybrid deterministic + LLM monitor across three public exam sources: deduplicates agencies and alerts on Telegram only when the stage advances.",
-  tags:["LangChain","LiteLLM","SQLite","Telegram"]},
- {n:"GenAI-LangChain-AgenteAvaliador",title:"Review triage + eval",fig:"30",figpt:"casos difíceis rotulados: ironia, mistos e injeção de instrução",figen:"hard labeled cases: sarcasm, mixed reviews and prompt injection",
-  pt:"Classifica avaliações com um modelo local e responde conforme o sentimento, e mede o classificador: acurácia, F1, calibração da confiança e acerto por categoria.",
-  en:"Classifies reviews with a local model and drafts a reply by sentiment, then measures the classifier: accuracy, F1, confidence calibration and accuracy by category.",
-  tags:["LangChain","Ollama","Pydantic","LLM eval"]},
- {n:"pklot-troca-lm-head",fig:"0,9929",figpt:"F1 ao trocar de estacionamento (MobileNet: 0,9442)",figen:"F1 across parking lots (MobileNet: 0.9442)",
-  pt:"Troca a LM Head do GIT por uma cabeça binária para dizer se a vaga está livre, comparada a uma MobileNetV3 no PKLot.",
-  en:"Swaps GIT's LM head for a binary head to classify parking spots, compared with a MobileNetV3 on PKLot.",
-  tags:["PyTorch","Transformers","PKLot"]},
- {n:"observatorio-digital-bigdata-arch",fig:"Lambda",figpt:"arquitetura de big data",figen:"big data architecture",
-  pt:"Arquitetura para monitorar desinformação e redes de bots em mídias sociais.",
-  en:"Architecture for monitoring disinformation and bot networks on social media.",
-  tags:["Kafka","Spark","HDFS","Neo4j"]}
-
-];
-const O = [
- {n:"coachman",fig:"pygame → web",figpt:"Python no navegador via WebAssembly",figen:"Python in the browser via WebAssembly",
-  pt:"Jogo de labirinto brasileiro em pygame, com a IA de cada perseguidor explicada e um modo Raio-X que mostra o alvo em tempo real.",
-  en:"Brazilian maze game in pygame, with each chaser's AI explained and an X-ray mode that shows its target live.",
-  tags:["pygame-ce","WebAssembly","GitHub Pages"],extra:[["Jogar / Play","https://lucasmsorrentino.github.io/coachman/"]]}
-];
-const M = [
- ["ProdGenAI","Chatbot com Llama 3.3 70B em produção numa VM ARM","Llama 3.3 70B chatbot in production on an ARM VM"],
- ["visuDados-storyTelling","Desigualdades raciais em internações do SUS","Racial inequalities in SUS hospital admissions"],
- ["NLP","NLP clássico: TF-IDF, LSA e k-means","Classic NLP: TF-IDF, LSA and k-means"],
- ["monitor_c3sl","Monitor de site com hash e alertas no Telegram","Website monitor with hashing and Telegram alerts"],
-  ["genaiufpr-fastapi","API guiada com FastAPI e open-meteo","Guided FastAPI exercise with open-meteo"]
-];
-const gh = n => "https://github.com/lucasmsorrentino/" + n;
-const card = p => `
- <article class="card">
-  <div class="fig">${p.fig}<small><span class="pt">${p.figpt}</span><span class="en">${p.figen}</span></small></div>
-  <h3>${p.title || p.n}</h3>
-  ${p.statept ? `<span class="state"><span class="pt">${p.statept}</span><span class="en">${p.stateen}</span></span>` : ""}
-  <p class="pt">${p.pt}</p><p class="en">${p.en}</p>
-  <div class="go"><a href="${gh(p.n)}"><span class="pt">Código</span><span class="en">Code</span></a>${(p.extra||[]).map(e => `<a href="${e[1]}">${e[0]}</a>`).join("")}</div>
-  <div class="tags">${p.tags.map(t => `<span>${t}</span>`).join("")}</div>
- </article>`;
-document.getElementById("cards").insertAdjacentHTML("beforeend", P.map(card).join(""));
-document.getElementById("outros-cards").insertAdjacentHTML("beforeend", O.map(card).join(""));
-document.getElementById("more").innerHTML = M.map(m => `<li><a href="${gh(m[0])}">${m[0]}</a><br><span class="pt">${m[1]}</span><span class="en">${m[2]}</span></li>`).join("");
 const root = document.documentElement;
 const setLang = l => { root.dataset.lang = l; root.lang = l === "en" ? "en" : "pt-BR"; try { localStorage.setItem("lang", l) } catch (e) {} };
 try { const s = localStorage.getItem("lang"); if (s === "en" || s === "pt") setLang(s) } catch (e) {}
+const u = ["sorrentino", "lucasm"].reverse().join(""), d = ["com", "gmail"].reverse().join(".");
+const addr = u + "\u0040" + d;
+document.querySelectorAll(".mail").forEach(el => { if (el.tagName === "A") el.href = "mailto:" + addr; else el.textContent = addr; el.hidden = false; });
 document.getElementById("lang").addEventListener("click", () => setLang(root.dataset.lang === "pt" ? "en" : "pt"));
 }
 </script>
